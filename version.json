@@ -1,0 +1,12 @@
+{
+  "version": "1.0.3",
+  "buildNumber": 60,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/bahman-it/bayan-updates/releases/download/v1.0.3/bayan-1.0.3.apk",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.bahman.it.bayan",
+  "releaseNotes": {
+    "ku": "• چاکسازی و زیادکردنی تایبەتمەندی نوێ\n• باشترکردنی خێرایی بەرنامە",
+    "ar": "• تحسينات وميزات جديدة",
+    "en": "• Improvements and new features"
+  }
+}
