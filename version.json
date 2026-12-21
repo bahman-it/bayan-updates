@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "buildNumber": 61,
+  "version": "1.0.7",
+  "buildNumber": 63,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/bahman-it/bayan-updates/releases/download/v1.0.5/bayan-1.0.5.apk",
+  "apkUrl": "https://github.com/bahman-it/bayan-updates/releases/download/v1.0.7/bayan-1.0.7.apk",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.bahman.it.bayan",
   "releaseNotes": {
     "ku": "• وەشانی نوێی بەیان (1.0.7)",
