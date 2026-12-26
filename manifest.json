@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "packs": {
+    "ai_recitation_model": {
+      "url": "https://raw.githubusercontent.com/bahman-it/bayan-updates/files/ml/judge.int8.onnx.gz",
+      "downloadBytes": 57835420,
+      "extractedBytes": 72705392,
+      "sha256": "22a73ceaaf3580454130bf4be4199e4a4519e2e6ff463d7456a03fbe848ec901",
+      "gzSha256": "9e86193466f034debaac35afc3abe127f014630f8c34f2ae26ac1cd3b6b1fa4f",
+      "compression": "gzip",
+      "targetFile": "judge.int8.onnx"
+    },
+    "zikr_audio_pack": {
+      "url": "https://raw.githubusercontent.com/bahman-it/bayan-updates/files/audio/zikr_audio.zip",
+      "rawBaseUrl": "https://raw.githubusercontent.com/bahman-it/bayan-updates/files/audio/zikr",
+      "downloadBytes": 41215329,
+      "fileCount": 291,
+      "sha256": "48cadc5cd0915a9dc0bf670f5b045663856c114b6ac9faee98dec1c9b3004d6d",
+      "compression": "zip"
+    },
+    "noorani_audio_pack": {
+      "url": "https://raw.githubusercontent.com/bahman-it/bayan-updates/files/audio/noorani_audio.zip",
+      "rawBaseUrl": "https://raw.githubusercontent.com/bahman-it/bayan-updates/files/audio/noorani",
+      "downloadBytes": 31177958,
+      "fileCount": 1992,
+      "sha256": "52f6e2a2443c5b0e39eeca933c96c7fc91495ec0b30e77a3cfa8edba77f65985",
+      "compression": "zip"
+    }
+  }
+}
