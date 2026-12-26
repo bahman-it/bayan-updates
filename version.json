@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0b",
-  "buildNumber": 66,
+  "version": "1.1.1b",
+  "buildNumber": 67,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/bahman-it/bayan-updates/releases/download/v1.1.0b/bayan-1.1.0b.apk",
+  "apkUrl": "https://github.com/bahman-it/bayan-updates/releases/download/v1.1.1b/bayan-1.1.1b.apk",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.bahman.it.bayan",
   "releaseNotes": {
-    "ku": "• وەشانی نوێی بەیان (1.1.0b)",
-    "ar": "• إصدار جديد من تطبيق بيان (1.1.0b)",
-    "en": "• New Bayan release (1.1.0b)"
+    "ku": "• وەشانی نوێی بەیان (1.1.1b)",
+    "ar": "• إصدار جديد من تطبيق بيان (1.1.1b)",
+    "en": "• New Bayan release (1.1.1b)"
   }
 }
