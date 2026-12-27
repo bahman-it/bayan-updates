@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#06181A" />
+  <title>Privacy Policy — Bayan (بەیان) Islamic App</title>
+  <meta name="description" content="Official Privacy Policy for Bayan (com.bahman.it.bayan) — an ad-free Islamic companion app built with privacy first." />
+  <link rel="icon" type="image/png" href="site-assets/bayan_icon_192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #06181A;
+      --bg-card: rgba(11, 39, 42, 0.78);
+      --border-soft: rgba(223, 192, 121, 0.22);
+      --border-strong: rgba(242, 220, 159, 0.44);
+      --gold: #DFC079;
+      --gold-bright: #F5E0A3;
+      --text-main: #F4F7F6;
+      --text-muted: #AFC7C5;
+      --text-dim: #7F9E9C;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-deep);
+    }
+
+    body {
+      font-family: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: radial-gradient(1100px 560px at 50% -120px, #124546 0%, #082326 50%, #051416 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.75;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-soft);
+      color: var(--gold-bright);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .back-link:hover {
+      background: rgba(223, 192, 121, 0.14);
+    }
+
+    .lang-jump {
+      display: inline-flex;
+      gap: 8px;
+    }
+
+    .lang-pill {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(223, 192, 121, 0.14);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-bright);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .hero {
+      background: linear-gradient(165deg, rgba(13, 52, 54, 0.86) 0%, rgba(7, 29, 32, 0.94) 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xl);
+      padding: 28px 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .brand-row img {
+      width: 56px;
+      height: 56px;
+      border-radius: 15px;
+      border: 2px solid var(--gold);
+    }
+
+    .hero h1 {
+      font-size: 1.48rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      line-height: 1.3;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .badge {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-soft);
+      color: var(--text-muted);
+    }
+
+    .badge-green {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.36);
+      color: #6EE7B7;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      margin-bottom: 18px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+
+    .card.rtl {
+      direction: rtl;
+      text-align: right;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(223, 192, 121, 0.18);
+    }
+
+    .card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--gold);
+      margin-top: 16px;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .card ul {
+      padding-inline-start: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card li {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 7px;
+    }
+
+    .card li strong {
+      color: var(--text-main);
+    }
+
+    .card a {
+      color: var(--gold-bright);
+      text-decoration: underline;
+    }
+
+    .summary-box {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.10);
+      border: 1px solid rgba(16, 185, 129, 0.30);
+      color: #D1FAE5;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    .latin {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(223, 192, 121, 0.16);
+      font-size: 0.82rem;
+      color: var(--text-dim);
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <a class="back-link" href="index.html">← Download Bayan / دابەزاندنی بەیان</a>
+      <div class="lang-jump">
+        <a class="lang-pill" href="#en">English</a>
+        <a class="lang-pill" href="#ku">کوردی (سۆرانی)</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="brand-row">
+        <img src="site-assets/bayan_icon_192.png" alt="Bayan App Icon" />
+        <div>
+          <h1>Privacy Policy — سیاسەتی پاراستنی نهێنی</h1>
+          <div style="color: var(--text-muted); font-size: 0.9rem;">
+            Bayan — بەیان (Comprehensive Islamic Companion)
+          </div>
+        </div>
+      </div>
+      <div class="meta">
+        <span class="badge">Package: com.bahman.it.bayan</span>
+        <span class="badge">Developer: Sayd Bahman Barznji (Bahman IT)</span>
+        <span class="badge badge-green">100% Ad-Free • No Account Required</span>
+        <span class="badge">Last Updated: December 27, 2026</span>
+      </div>
+    </header>
+
+    <!-- ENGLISH PRIVACY POLICY (APKPure, Google Play & App Store Compliant) -->
+    <section class="card" id="en" lang="en" dir="ltr">
+      <h2>Privacy Policy (English)</h2>
+
+      <div class="summary-box">
+        <strong>Privacy at a Glance:</strong> Bayan is a free, ad-free Islamic application created for beneficial knowledge and worship. We do <strong>not</strong> require user accounts, do <strong>not</strong> display third-party ads, do <strong>not</strong> track you across apps or websites, and do <strong>not</strong> sell or share your personal data.
+      </div>
+
+      <h3>1. Information We Collect &amp; Process Locally</h3>
+      <p>
+        Bayan is designed to function primarily offline on your device. Most preferences — including your Quran bookmarks, reading progress, selected reciter, downloaded audio/Mushafs, prayer calculation settings, and home-screen widget preferences — are stored strictly locally on your device.
+      </p>
+
+      <h3>2. Device Permissions &amp; Why They Are Used</h3>
+      <ul>
+        <li>
+          <strong>Location (GPS / Approximate Location):</strong> Used solely on your device to calculate accurate local Prayer Times and determine the Qiblah direction. Your location coordinates are stored locally on your device and are never sold or shared with advertising or tracking networks. You may also enter a city manually without granting GPS permission.
+        </li>
+        <li>
+          <strong>Microphone (Record Audio):</strong> Used only when you explicitly start the optional Quran Recitation Checker or Memorization feature. Speech recognition runs <strong>100% offline on your device</strong> using the locally downloaded AI model. Your voice audio is never uploaded to external servers and is not permanently recorded.
+        </li>
+        <li>
+          <strong>Notifications &amp; Exact Alarms:</strong> Used exclusively to deliver scheduled Adhan prayer alerts, Ramadan/Sahur reminders, daily Athkar reminders, and progress updates during background downloads or video exports.
+        </li>
+        <li>
+          <strong>Photos, Media &amp; Local Storage (Optional):</strong> Accessed only when you choose to select background photos, videos, or audio files in Bayan Media Studio, or when you save exported Quran videos, images, audio files, or PDF books to your device.
+        </li>
+        <li>
+          <strong>Internet Access:</strong> Used only to fetch user-requested content such as Quran recitations, Mushaf pages, optional offline AI/audio packs, Islamic books, audio lectures, live Quran radio streams, stock studio videos, and checking for newer app releases.
+        </li>
+      </ul>
+
+      <h3>3. Voluntary Feedback &amp; Optional Crash Reports</h3>
+      <ul>
+        <li>
+          <strong>User-Submitted Feedback:</strong> If you voluntarily submit a bug report, rating comment, or feature suggestion inside Settings → Feedback, the message you write (together with your optional contact email, if provided, and basic app version/device model information) is sent via Web3Forms solely to the developer so we can fix bugs and improve Bayan.
+        </li>
+        <li>
+          <strong>Crash Reporting:</strong> Optional anonymous crash diagnostics are turned <strong>off by default</strong> on FOSS/APK builds and can be enabled or disabled at any time from Settings → Privacy.
+        </li>
+      </ul>
+
+      <h3>4. Third-Party Services &amp; Content Hosts</h3>
+      <p>
+        Bayan contains <strong>no advertising SDKs</strong> and <strong>no behavioral analytics trackers</strong>. When you choose to stream or download Islamic media (such as Quran recitations, Mushafs, live radio, or optional packs), your device makes standard HTTPS requests directly to public Islamic media mirrors and GitHub repositories hosting those files.
+      </p>
+
+      <h3>5. Children's Privacy</h3>
+      <p>
+        Bayan is safe for users of all ages, including families and children. Because we do not require registration or collect personal profiles, we do not knowingly collect personally identifiable information from children under 13 (or the applicable age in your jurisdiction).
+      </p>
+
+      <h3>6. Data Retention, Control &amp; Deletion</h3>
+      <p>
+        All app preferences, reading positions, bookmarks, downloaded recitations, Mushafs, books, and optional AI packs live locally on your device. You can delete downloaded packs, recitations, or cached files at any time inside the app via <strong>Downloads &amp; Storage (دامەزراندن و بیرگە)</strong>, or remove all local app data completely by clearing app storage or uninstalling Bayan.
+      </p>
+
+      <h3>7. Changes to This Policy</h3>
+      <p>
+        If we introduce new features that affect how permissions or data are handled, we will update this Privacy Policy page and revise the "Last Updated" date above.
+      </p>
+
+      <h3>8. Contact Information</h3>
+      <p>
+        If you have any questions or privacy requests regarding Bayan, please contact the developer:
+      </p>
+      <ul>
+        <li><strong>Developer:</strong> Sayd Bahman Barznji (Bahman IT)</li>
+        <li><strong>Official TikTok:</strong> <a href="https://www.tiktok.com/@bayan_quran_offical" target="_blank" rel="noopener">@bayan_quran_offical</a></li>
+        <li><strong>Developer TikTok:</strong> <a href="https://www.tiktok.com/@bahman.it" target="_blank" rel="noopener">@bahman.it</a></li>
+        <li><strong>WhatsApp Support:</strong> <a href="https://wa.me/9647817115750" target="_blank" rel="noopener">+964 781 711 5750</a></li>
+        <li><strong>Official Download Page:</strong> <a href="https://bahman-it.github.io/bayan-updates/">https://bahman-it.github.io/bayan-updates/</a></li>
+      </ul>
+    </section>
+
+    <!-- KURDISH (SORANI) PRIVACY POLICY -->
+    <section class="card rtl" id="ku" lang="ku" dir="rtl">
+      <h2>سیاسەتی پاراستنی نهێنی (کوردی سۆرانی)</h2>
+
+      <div class="summary-box">
+        <strong>کورتە:</strong> ئەپی <strong>بەیان</strong> ئەپێکی گشتگیری ئیسلامیی بێبەرامبەر و بێ ڕێکلامە. ئەپەکە هیچ هەژمار و چوونەژوورەوەیەک (Login) ناخوازێت، هیچ ڕێکلامێکی تێدا نییە، چاودێریی بەکارهێنەران ناکات و بە هیچ شێوەیەک زانیاریی کەسیت نافرۆشێت و هاوبەش ناکات.
+      </div>
+
+      <h3>١. زانیارییە خەزنکراوەکان لەسەر ئامێرەکەت</h3>
+      <p>
+        زۆربەی کارەکانی بەیان بەبێ ئینتەرنێت (ئۆفڵاین) ئەنجام دەدرێن. هەموو ڕێکخستنەکان، کۆتا شوێنی خوێندنەوەی قورئان، نیشانەکان (Bookmarks)، قورئانخوێنی هەڵبژێردراو، فایلە دابەزێنراوەکان و ڕێکخستنەکانی وێجێت تەنها لەناو بیرگەی خودی مۆبایلەکەتدا هەڵدەگیرێن.
+      </p>
+
+      <h3>٢. مۆڵەتەکانی مۆبایل و هۆکاری بەکارهێنانیان</h3>
+      <ul>
+        <li>
+          <strong>شوێن (<span class="latin">Location / GPS</span>):</strong> تەنها بۆ هەژمارکردنی وردی کاتەکانی نوێژ و ئاراستەی قیبلە لەسەر خودی مۆبایلەکەت بەکاردێت و بۆ هیچ سێرڤەرێکی چاودێری یان ڕێکلام نانێردرێت. دەتوانیت بە دەستیش ناوی شار هەڵبژێریت.
+        </li>
+        <li>
+          <strong>مایکرۆفۆن (<span class="latin">Microphone</span>):</strong> تەنها کاتێک خۆت بەشی پشکنەری خوێندنەوەی قورئان یان لەبەرکردن دادەگریت بەکاردێت. شیکردنەوەی دەنگ <strong>١٠٠٪ بەبێ ئینتەرنێت لەسەر مۆبایلەکەت</strong> لە ڕێگەی مۆدێلی <span class="latin">AI</span>ـی ناوخۆیی ئەنجام دەدرێت و دەنگت بۆ هیچ شوێنێک نانێردرێت و خەزن ناکرێت.
+        </li>
+        <li>
+          <strong>ئاگادارکردنەوەکان (<span class="latin">Notifications &amp; Alarms</span>):</strong> تەنها بۆ لێدانی بانگ لە کاتی نوێژەکاندا، بیرهێنانەوەی پارشێو و زیکرەکان، و پیشاندانی ڕێژەی تەواوبوونی ڕێندەری ڤیدیۆ بەکاردێت.
+        </li>
+        <li>
+          <strong>گەلەری و بیرگە (ئارەزوومەندانە):</strong> تەنها کاتێک خۆت لە ستۆدیۆی بەیان وێنە یان ڤیدیۆ هەڵدەبژێریت یان ڤیدیۆ و وێنەی ئایەتێک لە گەلەریدا پاشەکەوت دەکەیت بەکاردێت.
+        </li>
+        <li>
+          <strong>ئینتەرنێت:</strong> تەنها بۆ دابەزاندنی ئەو بابەتانەی خۆت داوایان دەکەیت (دەنگی قورئانخوێنان، موسحەفەکان، مۆدێلی <span class="latin">AI</span>، کتێبەکان، وانە دەنگییەکان، ڕادیۆ و پشکنینی وەشانی نوێی ئەپ).
+        </li>
+      </ul>
+
+      <h3>٣. ناردنی فیدباک و کێشەکان (بە ئارەزووی خۆت)</h3>
+      <p>
+        ئەگەر خۆت لە بەشی «ڕێکخستنەکان ← ناردنی کێشە و پێشنیار» پەیامێک بنێریت، تەنها ئەو دەقەی دەینووسیت لەگەڵ ئیمەیڵ (ئەگەر بینووسیت) و جۆری ئامێر و وەشانی ئەپەکە دەگاتە گەشەپێدەر تەنها بۆ چارەسەرکردنی کێشەکەت.
+      </p>
+
+      <h3>٤. کۆنتڕۆڵ و سڕینەوەی زانیارییەکان</h3>
+      <p>
+        لە هەر کاتێکدا دەتوانیت هەموو فایلە دابەزێنراوەکان و کاش لە بەشی <strong>«دامەزراندن و بیرگە»</strong> لەناو خودی ئەپەکەدا بسڕیتەوە، یان بە سڕینەوەی ئەپەکە تەواوی داتاکان لەسەر مۆبایلەکەت لادەچن.
+      </p>
+
+      <h3>٥. پەیوەندی بە گەشەپێدەرەوە</h3>
+      <ul>
+        <li><strong>گەشەپێدەر:</strong> سەید بەهمەن بەرزنجی (<span class="latin">Bahman IT</span>)</li>
+        <li><strong>تیکتۆکی بەیان:</strong> <a class="latin" href="https://www.tiktok.com/@bayan_quran_offical" target="_blank" rel="noopener">@bayan_quran_offical</a></li>
+        <li><strong>تیکتۆکی گەشەپێدەر:</strong> <a class="latin" href="https://www.tiktok.com/@bahman.it" target="_blank" rel="noopener">@bahman.it</a></li>
+        <li><strong>واتساپ:</strong> <a class="latin" href="https://wa.me/9647817115750" target="_blank" rel="noopener">+964 781 711 5750</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2026 Bayan (<span class="latin">com.bahman.it.bayan</span>) — <a href="index.html">Official Download Page</a></p>
+    </footer>
+  </main>
+</body>
+</html>
