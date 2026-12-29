@@ -10,7 +10,7 @@
       "iconUrl": "",
       "contentUrl": "https://raw.githubusercontent.com/bahman-it/bayan-updates/modules/modules/prayer_fiqh/content.json",
       "sizeBytes": 3202,
-      "enabled": true,
+      "enabled": false,
       "order": 1,
       "placement": "primary"
     }
